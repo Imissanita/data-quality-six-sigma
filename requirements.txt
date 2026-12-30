@@ -1,0 +1,7 @@
+pandas
+pymysql
+cryptography
+python-dotenv
+plotly
+streamlit
+pytest

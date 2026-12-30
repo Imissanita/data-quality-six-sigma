@@ -1,0 +1,18 @@
+rule,effect,possible_cause,severity,occurrence,detection
+M1,Delivery time cannot be measured,Carrier update not received,6,,3
+M2,Seller handling time cannot be measured,Pickup scan missed,5,,3
+M3,Payment delay cannot be checked,Payment system did not send the time,4,,3
+M4,Product is missing from category reports,Seller left the field empty,4,,2
+M5,Shipping cost may be wrong,Seller left the field empty,6,,3
+D1,Sales are counted twice,Same file loaded twice,9,,4
+D2,Order value is too high,Same line sent twice,8,,5
+D3,Review scores are counted twice,One review saved for several orders,4,,6
+T1,Handling time is negative,Clock or time zone error,6,,6
+T2,Transit time is negative,Dates entered in the wrong field,6,,6
+T3,Process order looks wrong,Approval saved late or goods sent early,4,,7
+L1,Customer region is unknown,Customer record not loaded,7,,4
+L2,Item cannot be linked to a sale,Order record not loaded,8,,4
+L3,Product details are unknown,Product record not loaded,6,,4
+L4,Seller performance is wrong,Seller record not loaded,7,,4
+L5,Order value is unknown,Item record not loaded,8,,5
+L6,Income cannot be checked,Payment record not loaded,8,,5

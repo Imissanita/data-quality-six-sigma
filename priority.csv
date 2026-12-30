@@ -1,0 +1,8 @@
+min_severity,min_occurrence,min_detection,priority
+9,4,1,High
+8,2,5,High
+7,6,1,High
+6,4,6,High
+8,1,1,Medium
+6,3,1,Medium
+4,5,5,Medium
