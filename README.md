@@ -1,5 +1,7 @@
 # Data quality with Six Sigma
 
+Live page: https://data-quality-six-sigma-site.vercel.app
+
 This project treats bad data like a defect in a factory. It follows the DMAIC steps (Define, Measure, Analyze, Improve,
 Control) on about 100,000 orders from the Brazilian online shop Olist.
 
