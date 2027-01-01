@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data quality with Six Sigma</title>
+<meta name="description" content="Finding bad data in 99,441 online orders with the Six Sigma DMAIC steps.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>How bad is the data?</h1>
+  <p id="intro"></p>
+
+  <h2>Most problems come from three rules</h2>
+  <div class="chart"><canvas id="pareto" role="img" aria-label="Pareto chart of defects by rule"></canvas></div>
+  <div class="scroll"><table id="rules"></table></div>
+
+  <h2>Is it getting worse?</h2>
+  <label>Rule <select id="rule"></select></label>
+  <div class="chart"><canvas id="pchart" role="img" aria-label="Control chart of the weekly defect rate"></canvas></div>
+  <p id="weeks" role="status"></p>
+  <p class="note">This is a p-chart. The limits move because the number of orders changes every week. Weeks with too few orders are not judged.</p>
+
+  <h2>What should be fixed first?</h2>
+  <p>Change the scores (1 to 10) and see how the ranking moves. RPN is severity x occurrence x detection. The priority looks at severity
+    first, so the two can disagree.</p>
+  <div class="scroll"><table id="fmea"></table></div>
+  <p id="disagree" role="status"></p>
+  <p class="note">The scores are examples. Your changes stay on this page and disappear when you reload it. The priority table is made for
+    this project and is not the official AIAG-VDA table.</p>
+
+  <h2>Limits</h2>
+  <p>Some rules overlap, so the total depends on which rules are used. A broken rule is not always a mistake. Goods can really be sent before
+    payment is approved.</p>
+  <footer>
+    <p>Data: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist</a> (CC BY-NC-SA 4.0).</p>
+    <p><a href="https://github.com/Imissanita/data-quality-six-sigma">Code on GitHub</a></p>
+    <p>Anita Dhanuk, <a href="https://www.anita-dhanuk.com.np/">portfolio</a></p>
+  </footer>
+</main>
+<script src="chart.umd.js"></script>
+<script src="data.js"></script>
+<script src="helpers.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
