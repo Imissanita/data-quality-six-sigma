@@ -47,6 +47,8 @@ python control.py
 python -m streamlit run app.py
 ```
 
+The results are saved in `output`, so the dashboard opens without MySQL. To only see it, run the first and last command.
+
 `python -m pytest` runs the tests.
 
 ## Things to keep in mind

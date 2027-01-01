@@ -1,0 +1,18 @@
+rule,type,description,opportunities,defects,dpmo
+M1,missing,Delivered order has no delivery date,96478,8,82.92045855013578
+M2,missing,Delivered order has no carrier pickup date,96478,2,20.730114637533944
+M3,missing,Delivered order has no approval date,96478,14,145.1108024627376
+M4,missing,Product has no category,32951,610,18512.336499651
+M5,missing,Product has no weight or size,32951,2,60.696185244757366
+D1,duplicate,Order ID appears more than once,99441,0,0.0
+D2,duplicate,Same item line appears more than once in an order,112650,0,0.0
+D3,duplicate,Review ID appears more than once,99224,814,8203.660404740789
+T1,date,Carrier picked up before the order was placed,97658,166,1699.8095394130537
+T2,date,Delivered before the carrier picked it up,96475,23,238.40373153666752
+T3,date,Carrier picked up before payment was approved,97644,1359,13917.905862111344
+L1,link,Order points to a customer that does not exist,99441,0,0.0
+L2,link,Item points to an order that does not exist,112650,0,0.0
+L3,link,Item points to a product that does not exist,112650,0,0.0
+L4,link,Item points to a seller that does not exist,112650,0,0.0
+L5,link,Delivered order has no items,96478,0,0.0
+L6,link,Delivered order has no payment,96478,1,10.365057318766972

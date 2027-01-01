@@ -84,10 +84,10 @@ with improve:
              "This is an example table, not the official AIAG-VDA one.")
     table = st.data_editor(pd.read_csv(os.path.join(HERE, "priority.csv")), hide_index=True, num_rows="dynamic",
                            column_config={"priority": st.column_config.SelectboxColumn(options=["High", "Medium", "Low"])})
-    if st.button("Save changes"):
-        edited.drop(columns="description").to_csv(os.path.join(HERE, "fmea.csv"), index=False)
-        table.dropna().to_csv(os.path.join(HERE, "priority.csv"), index=False)
-        st.success("Saved")
+    st.write("Changes here are only for you. To keep them, download the files and replace the ones in the project.")
+    a, b = st.columns(2)
+    a.download_button("Download fmea.csv", edited.drop(columns="description").to_csv(index=False), "fmea.csv")
+    b.download_button("Download priority.csv", table.dropna().to_csv(index=False), "priority.csv")
     ranked = rank(edited, table.dropna())
     st.subheader("Ranking")
     st.dataframe(ranked[["rule", "description", "severity", "occurrence", "detection", "rpn", "priority",
